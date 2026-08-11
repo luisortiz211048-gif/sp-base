@@ -4,7 +4,11 @@ import org.springframework.stereotype.Component;
 import com.empresa.paymentservice.domain.models.Account;
 import com.empresa.paymentservice.domain.port.output.AccountRepositoryPort;
 import com.empresa.paymentservice.infrastructure.adapters.output.persistence.user.UserEntity;
+<<<<<<< HEAD
 import com.empresa.paymentservice.infrastructure.adapters.output.persistence.user.UserJpaRepository; // 🚨 Necesitas importar el repo del papá
+=======
+import com.empresa.paymentservice.infrastructure.adapters.output.persistence.user.UserJpaRepository; 
+>>>>>>> testing
 
 /**
  * AccountPersistenceAdapter con mapeo directo corregido para 2 tablas relacionales
@@ -13,9 +17,14 @@ import com.empresa.paymentservice.infrastructure.adapters.output.persistence.use
 public class AccountPersistenceAdapter implements AccountRepositoryPort {
 
     private final AccountJpaRepository accountJpaRepository;
+<<<<<<< HEAD
     private final UserJpaRepository userJpaRepository; // 🚨 1. INVITADO CLAVE: Repositorio del papá
 
     // Inyección de ambos repositorios por constructor
+=======
+    private final UserJpaRepository userJpaRepository; 
+
+>>>>>>> testing
     public AccountPersistenceAdapter(AccountJpaRepository accountJpaRepository, UserJpaRepository userJpaRepository) {
         this.accountJpaRepository = accountJpaRepository;
         this.userJpaRepository = userJpaRepository;
